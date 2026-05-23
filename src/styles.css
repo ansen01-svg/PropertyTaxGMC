@@ -1,0 +1,113 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-emerald: var(--emerald);
+  --color-emerald-foreground: var(--emerald-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-danger: var(--danger);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.5rem;
+  /* Cream background, navy ink */
+  --background: oklch(0.985 0.012 90);
+  --foreground: oklch(0.22 0.05 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.05 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.05 265);
+  /* Navy primary */
+  --primary: oklch(0.27 0.08 265);
+  --primary-foreground: oklch(0.985 0.012 90);
+  --secondary: oklch(0.95 0.015 90);
+  --secondary-foreground: oklch(0.27 0.08 265);
+  --muted: oklch(0.95 0.015 90);
+  --muted-foreground: oklch(0.5 0.03 265);
+  --accent: oklch(0.93 0.02 90);
+  --accent-foreground: oklch(0.27 0.08 265);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.985 0.012 90);
+  --danger: oklch(0.55 0.22 27);
+  --border: oklch(0.9 0.02 90);
+  --input: oklch(0.9 0.02 90);
+  --ring: oklch(0.5 0.12 170);
+  /* Brand accents */
+  --emerald: oklch(0.5 0.12 170);
+  --emerald-foreground: oklch(0.985 0.012 90);
+  --gold: oklch(0.75 0.13 85);
+  --gold-foreground: oklch(0.22 0.05 265);
+  --navy: oklch(0.22 0.06 265);
+  --navy-foreground: oklch(0.985 0.012 90);
+  --chart-1: oklch(0.27 0.08 265);
+  --chart-2: oklch(0.5 0.12 170);
+  --chart-3: oklch(0.75 0.13 85);
+  --chart-4: oklch(0.55 0.18 30);
+  --chart-5: oklch(0.45 0.1 230);
+  /* Sidebar: deep navy */
+  --sidebar: oklch(0.2 0.05 265);
+  --sidebar-foreground: oklch(0.92 0.02 90);
+  --sidebar-primary: oklch(0.75 0.13 85);
+  --sidebar-primary-foreground: oklch(0.22 0.05 265);
+  --sidebar-accent: oklch(0.27 0.07 265);
+  --sidebar-accent-foreground: oklch(0.985 0.012 90);
+  --sidebar-border: oklch(0.3 0.05 265);
+  --sidebar-ring: oklch(0.75 0.13 85);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: -0.01em;
+  }
+}
